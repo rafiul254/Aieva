@@ -254,3 +254,5 @@ Released under the [MIT License](LICENSE).
 <div align="center">
 <sub>Aieva — screen-aware AI educational visualisation assistant (Math edition).</sub>
 </div>
+
+Design for Advanced Python programming course project
